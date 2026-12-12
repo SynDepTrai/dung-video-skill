@@ -31,3 +31,9 @@ Nếu có CapCut Desktop, mở một project mới, nhập các đoạn rời th
 - `.agents/skills/dung-video/SKILL.md`: quy trình và quy tắc chọn cách dựng.
 - `.agents/skills/dung-video/example.json`: chủ đề, lời thoại và cảnh mẫu.
 - `.agents/skills/dung-video/scripts/render.py`: dựng bản mẫu từ kế hoạch JSON.
+
+## Cắt clip thật
+
+Đặt bản sao clip gốc cạnh file kế hoạch JSON. Một cảnh có thể thêm "source": "clip.mp4", "start": 1.5 và "keep_audio": true. Mốc tính theo giây; "seconds" là thời lượng đoạn muốn giữ. Bản dựng giữ tiếng nguồn nếu có và đệm im lặng ở cảnh chữ. Đặt "keep_audio": false để tắt tiếng cảnh đó. File nguồn không bị sửa. Khung 9:16 đệm viền để không bị cắt mất nội dung, và xuất MP4 đã bỏ metadata nguồn.
+
+Chạy kiểm thử tích hợp bằng: python -m unittest discover -s tests -v
