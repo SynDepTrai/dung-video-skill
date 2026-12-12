@@ -1,0 +1,26 @@
+{
+  "topic": "Vì sao Wi-Fi yếu trong phòng trọ?",
+  "script": "Wi-Fi yếu chưa chắc do gói mạng. Thử đo cạnh router rồi đo ở chỗ hay dùng. Nếu chỉ chậm ở xa, thử chuyển router ra chỗ thoáng và cao hơn. Nếu chậm ngay cạnh router trên nhiều thiết bị, ghi lại thời điểm rồi báo nhà mạng.",
+  "scenes": [
+    {
+      "seconds": 5,
+      "title": "Wi-Fi phòng trọ yếu?",
+      "caption": "Chưa chắc do gói mạng."
+    },
+    {
+      "seconds": 7,
+      "title": "Đo ở hai chỗ",
+      "caption": "Thử gần router, rồi thử ở chỗ bạn hay dùng."
+    },
+    {
+      "seconds": 7,
+      "title": "Chỉ chậm ở xa?",
+      "caption": "Thử đặt router ở chỗ thoáng và cao hơn."
+    },
+    {
+      "seconds": 7,
+      "title": "Gần router vẫn chậm?",
+      "caption": "Thử thêm thiết bị khác. Nếu vẫn chậm, ghi lại giờ và báo nhà mạng."
+    }
+  ]
+}

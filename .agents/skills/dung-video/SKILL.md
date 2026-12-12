@@ -1,0 +1,14 @@
+---
+name: dung-video
+description: Turn a one-line topic or supplied footage into a drafted and rendered short video. Write the script, plan scenes, edit, caption and export; prefer a verified editable CapCut timeline when available. Use for requests to create, edit or produce a video, not for script-only requests.
+---
+
+# Dựng video
+
+Treat a topic alone as authorization to produce a local draft video, not just an outline. Unless the user says otherwise, use Vietnamese, a vertical 9:16 format, roughly 25–40 seconds, and a clear hook in the first scene. Pick an audience and visual style appropriate to the topic; don't ask for style, duration, or a clip if you can make a reasonable draft. Use attached or specifically identified footage if supplied. Without footage, create an original motion-graphic/text explainer; use generated visuals or a local narration voice when available and useful. If no usable Vietnamese voice is available, make a readable text-led cut and say that it has no narration. Do not represent generated visuals as real footage.
+
+1. Write a spoken script plus a timecoded shot plan. Ground factual claims and don't invent figures, speech in footage, endorsements, or source clips. For real footage, review source and choose cuts, crop and caption timing from what it contains.
+2. Prefer CapCut Desktop if the host can open the installed app and actually perform the edits. Create a new local project and preserve original media. If possible deliver an editable project and MP4. Reopen and verify independent editing of video clips and caption blocks before claiming a native project. Do not write undocumented draft files. If app, permission, or a paid/cloud feature blocks this path, render with FFmpeg instead unless user expressly requires CapCut only.
+3. For a topic-only offline draft, produce a UTF-8 JSON manifest shaped like example.json. Each scene takes seconds, title and caption, with optional six-digit hex color. Make short lines pleasant to read; use the caption as body text and the title as a distinct label. Run: python scripts/render.py plan.json new-output-folder. It creates separate clean shots, editable SRT, the cut list, a clean video (titles but no subtitles) and a subtitled preview. If the script cannot run on this host, try the authorized local video renderer; if no renderer exists, deliver the package and be explicit that no video was rendered.
+4. Validate playback and check Vietnamese accents, caption sync, framing, duration and narration/music if present. Share verified preview and sources; distinguish a portable source kit from a native CapCut project.
+5. Never publish, purchase assets or spend credits, overwrite media, or upload private footage as part of this default workflow. Do not change an existing project unless requested. Ask only if the necessary step otherwise requires permission or the user's content cannot reasonably be substituted.
